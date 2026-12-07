@@ -1,7 +1,7 @@
 {
   "locale": "en",
-  "companyName": "Rihla",
-  "companyNameIsPlaceholder": true,
+  "companyName": "Al Rihla VIP Transport",
+  "companyNameIsPlaceholder": false,
   "tagline": "Private transfers, carefully arranged.",
   "description": "Private transportation for airport, hotel, city, and intercity journeys. Availability and price are confirmed directly on WhatsApp.",
   "whatsappNumber": "966594424813",
@@ -223,7 +223,7 @@
     "route": "Hello, I would like to enquire about a transfer from {origin} to {destination}. Please share availability and pricing. My travel date is: "
   },
   "seo": {
-    "title": "Rihla — Private transfers",
+    "title": "Al Rihla VIP Transport — Private transfers",
     "description": "Private transfers and comfortable journeys between airports, hotels, cities, and the places you need to be. Inquire on WhatsApp.",
     "ogImage": "/images/hero.jpg",
     "ogImageAlt": "Placeholder photograph of a black luxury sedan at dusk."
