@@ -73,7 +73,13 @@ export function HeaderBar({
           ) : (
             <Mark name={companyName} />
           )}
-          <span className={logo ? "sr-only" : "truncate text-sm font-semibold tracking-[0.16em] uppercase rtl:tracking-normal"}>
+          <span
+            className={
+              logo
+                ? "sr-only"
+                : "max-w-[7.5rem] text-[0.625rem] leading-tight font-semibold tracking-[0.04em] uppercase rtl:tracking-normal sm:max-w-none sm:truncate sm:text-sm sm:tracking-[0.16em]"
+            }
+          >
             {companyName}
           </span>
         </Link>
