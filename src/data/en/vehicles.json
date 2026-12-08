@@ -1,20 +1,21 @@
 [
   {
-    "id": "toyota-camry-2026",
-    "name": "TOYOTA CAMRY 2026",
+    "id": "toyota-camry",
+    "name": "TOYOTA CAMRY - WHITE",
     "category": "Sedan",
     "description": "A stylish and comfortable sedan for executive transfers, airport pickups and private city travel.",
-    "passengers": 5,
-    "luggage": 2,
+    "passengers": 3,
+    "passengersText": "3 + Driver",
+    "luggage": 3,
     "features": ["Modern LED lighting", "Aerodynamic body styling", "bold front grille", "Comfortable seating"],
     "image": "/images/camry.webp",
-    "imageAlt": "Placeholder photograph of colour image of a Toyota Camry 2026",
+    "imageAlt": "Photograph of a white Toyota Camry",
     "imagePosition": "center",
     "gallery": [],
     "order": 1,
     "featured": true,
     "price": null,
-    "suitability": "Airport and city transfers"
+    "suitability": "Umrah, Airport Transfer, Family Trip"
   },
   {
     "id": "hyundai-staria",

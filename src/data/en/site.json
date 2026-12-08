@@ -23,6 +23,7 @@
     { "label": "Articles", "href": "/articles" },
     { "label": "FAQ", "href": "/#faq" }
   ],
+  "footerServices": ["Airport Transfers", "Makkah Ziyarat", "Madinah Ziyarat", "Makkah to Madinah"],
   "footerNavigation": [
     { "label": "Fleet", "href": "/fleet" },
     { "label": "Articles", "href": "/articles" },
@@ -62,11 +63,13 @@
     "id": "fleet",
     "eyebrow": "The fleet",
     "title": "Featured\nvehicles",
-    "intro": "Demonstration vehicles. Replace them with the company fleet before launch.",
+    "intro": "Our VIP Fleet - Clean, Comfortable & Ready for Your Journey. Jeddah | Makkah | Madinah | Taif",
     "empty": "No vehicles are listed yet.",
     "passengersLabel": "Passengers",
     "luggageLabel": "Luggage",
     "capacityValue": "Up to {count}",
+    "luggageValue": "Up to {count} Bags",
+    "bestForLabel": "Best For",
     "inquireLabel": "Inquire on WhatsApp",
     "priceLabel": "Indicative",
     "viewAllLabel": "View all",
@@ -78,7 +81,7 @@
   "fleetPage": {
     "eyebrow": "The fleet",
     "title": "All vehicles",
-    "intro": "Demonstration vehicles. Replace them with the company fleet before launch.",
+    "intro": "Our VIP Fleet - Clean, Comfortable & Ready for Your Journey. Jeddah | Makkah | Madinah | Taif",
     "searchLabel": "Search",
     "searchPlaceholder": "Name or description",
     "categoryLabel": "Category",
@@ -195,7 +198,7 @@
     "socialLabel": "Social"
   },
   "footer": {
-    "blurb": "Private transfers for travellers and residents. Journeys are arranged directly, one conversation at a time.",
+    "blurb": "VIP Transport for Umrah, Ziyarat & Family Trips. Jeddah | Makkah | Madinah | Taif",
     "rights": "All rights reserved.",
     "inquiryLabel": "WhatsApp",
     "exploreLabel": "Explore"
@@ -218,6 +221,7 @@
     "loadingArticle": "Loading article…"
   },
   "messages": {
+    "service": "Hello, I would like to enquire about {service}. Please share availability and pricing. My pickup location and travel date are: ",
     "general": "Hello, I would like to arrange a private transfer. Please share availability and pricing. My pickup location and destination are: ",
     "vehicle": "Hello, I am interested in booking the {vehicle}. Please share availability and pricing. My pickup location and destination are: ",
     "route": "Hello, I would like to enquire about a transfer from {origin} to {destination}. Please share availability and pricing. My travel date is: "

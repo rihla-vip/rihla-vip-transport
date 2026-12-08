@@ -6,7 +6,7 @@ import { WhatsAppLink } from "@/components/whatsapp-link";
 import { getSiteForLocale } from "@/lib/content";
 import { localizeHref } from "@/lib/i18n";
 import { getLocale } from "@/lib/locale";
-import { inquiryLink, isWhatsappConfigured } from "@/lib/whatsapp";
+import { fillTemplate, inquiryLink, isWhatsappConfigured } from "@/lib/whatsapp";
 
 function Mark({ name }: { name: string }) {
   return (
@@ -50,6 +50,28 @@ export async function Footer() {
                 </a>
               </li>
             ))}
+            {site.footerServices.map((service) => {
+              const serviceLink = inquiryLink(
+                site.whatsappNumber,
+                fillTemplate(site.messages.service, { service }),
+              );
+              return (
+                <li key={service}>
+                  <WhatsAppLink
+                    href={serviceLink.href}
+                    external={serviceLink.external}
+                    label={
+                      serviceLink.external
+                        ? `${service} (${site.footer.inquiryLabel})`
+                        : site.ui.whatsappUnavailable
+                    }
+                    className="text-sm text-ivory/80 transition-colors hover:text-ivory"
+                  >
+                    {service}
+                  </WhatsAppLink>
+                </li>
+              );
+            })}
           </ul>
         </nav>
         <div className="md:col-span-4 md:flex md:flex-col md:items-end">

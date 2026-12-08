@@ -5,6 +5,7 @@ import { lang as langParam } from "next/root-params";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { Container } from "@/components/container";
+import { VehicleSpecs } from "@/components/vehicle-card";
 import { WhatsAppIcon } from "@/components/whatsapp-icon";
 import { WhatsAppLink } from "@/components/whatsapp-link";
 import { getVehicleById } from "@/lib/catalog";
@@ -40,10 +41,6 @@ export default function VehiclePage({ params }: PageProps<"/[lang]/fleet/[id]">)
   );
 }
 
-function capacity(template: string, count: number) {
-  return template.replace("{count}", String(count));
-}
-
 async function VehicleDetail({ params }: Pick<PageProps<"/[lang]/fleet/[id]">, "params">) {
   const { lang, id } = await params;
   if (!isLocale(lang)) notFound();
@@ -73,12 +70,11 @@ async function VehicleDetail({ params }: Pick<PageProps<"/[lang]/fleet/[id]">, "
           {vehicle.name}
         </h1>
         <p className="mt-4 max-w-2xl text-lg leading-relaxed text-mist">{vehicle.description}</p>
-        <p className="mt-4 text-sm text-mist-dim">
-          {site.fleet.passengersLabel} {capacity(site.fleet.capacityValue, vehicle.passengers)}
-          {" · "}
-          {site.fleet.luggageLabel} {capacity(site.fleet.capacityValue, vehicle.luggage)}
-        </p>
-        {vehicle.suitability ? <p className="mt-2 text-sm text-ivory">{vehicle.suitability}</p> : null}
+        <VehicleSpecs
+          vehicle={vehicle}
+          fleet={site.fleet}
+          className="mt-4 space-y-1 text-sm text-mist-dim"
+        />
         {vehicle.price ? (
           <p className="mt-2 text-sm text-ivory">
             {site.fleet.priceLabel} {vehicle.price}
