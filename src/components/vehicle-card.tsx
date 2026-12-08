@@ -5,11 +5,36 @@ import { WhatsAppLink } from "@/components/whatsapp-link";
 import { getSiteForLocale, safeImagePosition } from "@/lib/content";
 import { localizeHref } from "@/lib/i18n";
 import { getLocale } from "@/lib/locale";
-import type { Vehicle } from "@/lib/types";
+import type { SiteContent, Vehicle } from "@/lib/types";
 import { fillTemplate, inquiryLink } from "@/lib/whatsapp";
 
 function capacity(template: string, count: number) {
   return template.replace("{count}", String(count));
+}
+
+export function VehicleSpecs({
+  vehicle,
+  fleet,
+  className,
+}: {
+  vehicle: Vehicle;
+  fleet: SiteContent["fleet"];
+  className?: string;
+}) {
+  const rows = [
+    [fleet.passengersLabel, vehicle.passengersText || capacity(fleet.capacityValue, vehicle.passengers)],
+    [fleet.luggageLabel, capacity(fleet.luggageValue, vehicle.luggage)],
+    ...(vehicle.suitability ? [[fleet.bestForLabel, vehicle.suitability]] : []),
+  ];
+  return (
+    <ul className={className}>
+      {rows.map(([label, value]) => (
+        <li key={label}>
+          <span className="text-mist">{label}:</span> {value}
+        </li>
+      ))}
+    </ul>
+  );
 }
 
 export async function VehicleCard({ vehicle }: { vehicle: Vehicle }) {
@@ -41,11 +66,11 @@ export async function VehicleCard({ vehicle }: { vehicle: Vehicle }) {
           <h3 className="mt-2 text-xl font-medium tracking-[-0.02em] text-ivory group-hover:text-gold">
             {vehicle.name}
           </h3>
-          <p className="mt-2 text-sm text-mist-dim">
-            {site.fleet.passengersLabel} {capacity(site.fleet.capacityValue, vehicle.passengers)}
-            {" · "}
-            {site.fleet.luggageLabel} {capacity(site.fleet.capacityValue, vehicle.luggage)}
-          </p>
+          <VehicleSpecs
+            vehicle={vehicle}
+            fleet={site.fleet}
+            className="mt-3 space-y-1 text-sm text-mist-dim"
+          />
           {vehicle.price ? (
             <p className="mt-2 text-sm text-ivory">
               {site.fleet.priceLabel} {vehicle.price}

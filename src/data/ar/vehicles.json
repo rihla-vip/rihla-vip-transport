@@ -1,20 +1,21 @@
 [
   {
-    "id": "toyota-camry-2026",
-    "name": "تويوتا كامري 2026",
+    "id": "toyota-camry",
+    "name": "تويوتا كامري - أبيض",
     "category": "سيدان",
     "description": "سيدان أنيقة ومريحة للتنقلات التنفيذية والاستقبال من المطار والتنقل الخاص داخل المدينة.",
-    "passengers": 5,
-    "luggage": 2,
+    "passengers": 3,
+    "passengersText": "3 + السائق",
+    "luggage": 3,
     "features": ["إضاءة LED حديثة", "هيكل انسيابي", "شبك أمامي بارز", "مقاعد مريحة"],
     "image": "/images/camry.webp",
-    "imageAlt": "صورة ملوّنة لتويوتا كامري 2026.",
+    "imageAlt": "صورة لتويوتا كامري بيضاء.",
     "imagePosition": "center",
     "gallery": [],
     "order": 1,
     "featured": true,
     "price": null,
-    "suitability": "تنقلات المطار والمدينة"
+    "suitability": "العمرة، التوصيل من وإلى المطار، الرحلات العائلية"
   },
   {
     "id": "hyundai-staria",

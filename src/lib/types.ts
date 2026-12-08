@@ -46,6 +46,7 @@ export type SiteContent = {
   socialLinks: SocialLink[];
   copyrightYear: string;
   navigation: NavLink[];
+  footerServices: string[];
   footerNavigation: NavLink[];
   hero: {
     eyebrow: string;
@@ -69,6 +70,8 @@ export type SiteContent = {
     passengersLabel: string;
     luggageLabel: string;
     capacityValue: string;
+    luggageValue: string;
+    bestForLabel: string;
     inquireLabel: string;
     priceLabel: string;
     viewAllLabel: string;
@@ -190,6 +193,7 @@ export type SiteContent = {
     loadingArticle: string;
   };
   messages: {
+    service: string;
     general: string;
     vehicle: string;
     route: string;
@@ -208,6 +212,8 @@ export type Vehicle = {
   category: string;
   description: string;
   passengers: number;
+  /** Optional display text that replaces "Up to {passengers}", e.g. "3 + Driver". */
+  passengersText?: string;
   luggage: number;
   features: string[];
   image: string;
