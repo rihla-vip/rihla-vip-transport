@@ -92,9 +92,15 @@ export async function Footer() {
           <ul className="mt-4 space-y-3 text-sm text-mist md:text-end">
             {site.contacts.map((contact) => (
               <li key={contact.phone}>
-                <a href={`tel:${contact.phone.replace(/\s/g, "")}`} className="text-ivory hover:text-gold">
-                  {contact.phone}
-                </a>
+                {/* Every displayed number opens the main WhatsApp line (site.whatsappNumber). */}
+                <WhatsAppLink
+                  href={configured ? link.href : `tel:${contact.phone.replace(/\s/g, "")}`}
+                  external={configured}
+                  label={configured ? `${site.footer.inquiryLabel}: ${contact.phone}` : contact.phone}
+                  className="text-ivory hover:text-gold"
+                >
+                  <bdi dir="ltr">{contact.phone}</bdi>
+                </WhatsAppLink>
                 <span className="block text-mist-dim">{contact.name}</span>
               </li>
             ))}
