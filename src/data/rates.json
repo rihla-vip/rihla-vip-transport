@@ -1,0 +1,53 @@
+{
+  "routes": [
+    "jeddah-makkah",
+    "makkah-jeddah",
+    "makkah-ziyarat",
+    "makkah-madinah",
+    "madinah-makkah",
+    "madinah-ziyarat",
+    "madinah-airport"
+  ],
+  "featuredRoute": "jeddah-makkah",
+  "vehicles": [
+    {
+      "vehicleId": "toyota-camry",
+      "prices": {
+        "jeddah-makkah": 200,
+        "makkah-jeddah": 200,
+        "makkah-ziyarat": 150,
+        "makkah-madinah": 350,
+        "madinah-makkah": 350,
+        "madinah-ziyarat": 150,
+        "madinah-airport": 120
+      },
+      "previousPrices": { "jeddah-makkah": 210 }
+    },
+    {
+      "vehicleId": "hyundai-staria",
+      "prices": {
+        "jeddah-makkah": 250,
+        "makkah-jeddah": 250,
+        "makkah-ziyarat": 250,
+        "makkah-madinah": 450,
+        "madinah-makkah": 450,
+        "madinah-ziyarat": 250,
+        "madinah-airport": 200
+      },
+      "previousPrices": { "jeddah-makkah": 260 }
+    },
+    {
+      "vehicleId": "toyota-hiace-passenger-bus",
+      "prices": {
+        "jeddah-makkah": 300,
+        "makkah-jeddah": 300,
+        "makkah-ziyarat": 250,
+        "makkah-madinah": 550,
+        "madinah-makkah": 550,
+        "madinah-ziyarat": 250,
+        "madinah-airport": 250
+      },
+      "previousPrices": { "jeddah-makkah": 350 }
+    }
+  ]
+}

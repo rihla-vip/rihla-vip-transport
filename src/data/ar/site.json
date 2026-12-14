@@ -20,6 +20,7 @@
   "copyrightYear": "2026",
   "navigation": [
     { "label": "الأسطول", "href": "/fleet" },
+    { "label": "الأسعار", "href": "/#rates" },
     { "label": "المقالات", "href": "/articles" },
     { "label": "الأسئلة", "href": "/#faq" }
   ],
@@ -98,6 +99,26 @@
     "nextLabel": "التالي",
     "pageLabel": "صفحة {page} من {pages}",
     "paginationLabel": "صفحات الأسطول"
+  },
+  "rates": {
+    "id": "rates",
+    "eyebrow": "الأسعار",
+    "title": "أسعار ثابتة\nلكل رحلة",
+    "intro": "الأسعار لكل مركبة بالريال السعودي. راسلنا على واتساب للحجز أو للسؤال عن مسار غير مذكور.",
+    "routeLabel": "المسار",
+    "priceFormat": "{amount} ر.س",
+    "previousPriceLabel": "كان",
+    "vehicleRatesTitle": "الأسعار",
+    "bookLabel": "احجز عبر واتساب",
+    "routes": {
+      "jeddah-makkah": "من جدة إلى مكة",
+      "makkah-jeddah": "من مكة إلى جدة",
+      "makkah-ziyarat": "زيارات مكة",
+      "makkah-madinah": "من مكة إلى المدينة",
+      "madinah-makkah": "من المدينة إلى مكة",
+      "madinah-ziyarat": "زيارات المدينة",
+      "madinah-airport": "مطار المدينة"
+    }
   },
   "articlesSection": {
     "id": "articles",
@@ -227,7 +248,7 @@
     "route": "مرحباً، أود الاستفسار عن تنقل من {origin} إلى {destination}. يرجى مشاركة التوفر والسعر. تاريخ السفر هو: "
   },
   "seo": {
-    "title": "الرحلة VIP للنقل — تنقلات خاصة",
+    "title": "الرحلة VIP للنقل - تاكسي العمرة مكة المدينة جدة",
     "description": "تنقلات خاصة ورحلات مريحة بين المطارات والفنادق والمدن والأماكن التي تريد الوصول إليها. استفسر عبر واتساب.",
     "ogImage": "/images/hero.jpg",
     "ogImageAlt": "صورة مؤقتة لسيارة سيدان فاخرة سوداء عند الغسق."

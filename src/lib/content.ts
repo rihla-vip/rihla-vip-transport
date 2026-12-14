@@ -10,8 +10,18 @@ import enArticles from "@/data/en/articles.json";
 import arArticles from "@/data/ar/articles.json";
 import serviceData from "@/data/services.json";
 import routeData from "@/data/routes.json";
+import ratesData from "@/data/rates.json";
 import type { Locale } from "@/lib/i18n";
-import type { Article, Faq, Route, Service, SiteContent, Vehicle } from "@/lib/types";
+import type {
+  Article,
+  Faq,
+  RatesData,
+  Route,
+  Service,
+  SiteContent,
+  Vehicle,
+  VehicleRates,
+} from "@/lib/types";
 import { isWhatsappConfigured } from "@/lib/whatsapp";
 
 function assert(condition: unknown, message: string): asserts condition {
@@ -218,6 +228,69 @@ sameIds(
   vehiclesByLocale.ar.map((vehicle) => vehicle.id),
   "vehicles.json",
 );
+function loadRates(rates: RatesData): RatesData {
+  const file = "rates.json";
+  assertUniqueIds(rates.routes, `${file} routes`);
+  assert(
+    rates.routes.includes(rates.featuredRoute),
+    `${file} featuredRoute "${rates.featuredRoute}" must be one of its routes.`,
+  );
+  assertUniqueIds(
+    rates.vehicles.map((entry) => entry.vehicleId),
+    `${file} vehicles`,
+  );
+  const vehicleIds = new Set(vehiclesByLocale.en.map((vehicle) => vehicle.id));
+  for (const entry of rates.vehicles) {
+    assert(vehicleIds.has(entry.vehicleId), `${file} lists unknown vehicle "${entry.vehicleId}".`);
+    for (const route of rates.routes) {
+      const price = entry.prices[route];
+      assert(
+        Number.isFinite(price) && price > 0,
+        `${file} needs a price above 0 for ${entry.vehicleId} on route "${route}".`,
+      );
+    }
+    for (const route of Object.keys(entry.prices)) {
+      assert(rates.routes.includes(route), `${file} has a price for unknown route "${route}".`);
+    }
+    for (const [route, previous] of Object.entries(entry.previousPrices)) {
+      assert(rates.routes.includes(route), `${file} has a previous price for unknown route "${route}".`);
+      assert(
+        Number.isFinite(previous) && previous > entry.prices[route],
+        `${file} previous price for ${entry.vehicleId} on "${route}" must be higher than the current price.`,
+      );
+    }
+  }
+  for (const [locale, site] of Object.entries(siteByLocale)) {
+    for (const route of rates.routes) {
+      assert(
+        (site.rates.routes[route] ?? "").trim().length > 0,
+        `${locale}/site.json rates.routes needs a label for "${route}".`,
+      );
+    }
+    assert(site.rates.priceFormat.includes("{amount}"), `${locale}/site.json rates.priceFormat needs {amount}.`);
+  }
+  for (const vehicles of Object.values(vehiclesByLocale)) {
+    for (const vehicle of vehicles) {
+      assert(vehicle.shortName.trim().length > 0, `Vehicle ${vehicle.id} needs a shortName.`);
+    }
+  }
+  return rates;
+}
+
+const rates = loadRates(ratesData as RatesData);
+
+export function getRates(): RatesData {
+  return rates;
+}
+
+export function getRatesForVehicle(vehicleId: string): VehicleRates | null {
+  return rates.vehicles.find((entry) => entry.vehicleId === vehicleId) ?? null;
+}
+
+export function formatPrice(site: SiteContent, amount: number): string {
+  return site.rates.priceFormat.replace("{amount}", String(amount));
+}
+
 sameIds(
   faqsByLocale.en.map((faq) => faq.id),
   faqsByLocale.ar.map((faq) => faq.id),
