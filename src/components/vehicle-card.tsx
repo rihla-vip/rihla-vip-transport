@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { FeaturedRate } from "@/components/rates";
 import { WhatsAppIcon } from "@/components/whatsapp-icon";
 import { WhatsAppLink } from "@/components/whatsapp-link";
 import { getSiteForLocale, safeImagePosition } from "@/lib/content";
@@ -71,6 +72,7 @@ export async function VehicleCard({ vehicle }: { vehicle: Vehicle }) {
             fleet={site.fleet}
             className="mt-3 space-y-1 text-sm text-mist-dim"
           />
+          <FeaturedRate site={site} vehicleId={vehicle.id} />
           {vehicle.price ? (
             <p className="mt-2 text-sm text-ivory">
               {site.fleet.priceLabel} {vehicle.price}

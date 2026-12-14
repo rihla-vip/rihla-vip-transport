@@ -5,6 +5,7 @@ import { lang as langParam } from "next/root-params";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { Container } from "@/components/container";
+import { VehicleRatesTable } from "@/components/rates";
 import { VehicleSpecs } from "@/components/vehicle-card";
 import { WhatsAppIcon } from "@/components/whatsapp-icon";
 import { WhatsAppLink } from "@/components/whatsapp-link";
@@ -80,6 +81,7 @@ async function VehicleDetail({ params }: Pick<PageProps<"/[lang]/fleet/[id]">, "
             {site.fleet.priceLabel} {vehicle.price}
           </p>
         ) : null}
+        <VehicleRatesTable site={site} vehicleId={vehicle.id} />
         <div className="relative mt-8 aspect-[16/8] overflow-hidden rounded-2xl">
           <Image
             src={vehicle.image}

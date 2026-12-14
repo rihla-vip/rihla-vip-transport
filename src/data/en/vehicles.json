@@ -1,6 +1,7 @@
 [
   {
     "id": "toyota-camry",
+    "shortName": "Camry",
     "name": "TOYOTA CAMRY - WHITE",
     "category": "Sedan",
     "description": "A stylish and comfortable sedan for executive transfers, airport pickups and private city travel.",
@@ -19,6 +20,7 @@
   },
   {
     "id": "hyundai-staria",
+    "shortName": "Staria",
     "name": "HYUNDAI STARIA",
     "category": "SUV",
     "description": "A spacious passenger vehicle suitable for family travel, airport transfers, group transport and VIP journeys.",
@@ -36,6 +38,7 @@
   },
   {
     "id": "toyota-hiace-passenger-bus",
+    "shortName": "Hiace",
     "name": "TOYOTA HIACE PASSENGER BUS",
     "category": "Van",
     "description": "A practical passenger bus for group transport, staff transfers, airport journeys and longer trips.",

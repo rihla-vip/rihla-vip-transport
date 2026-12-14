@@ -101,6 +101,20 @@ export type SiteContent = {
     pageLabel: string;
     paginationLabel: string;
   };
+  rates: {
+    id: string;
+    eyebrow: string;
+    title: string;
+    intro: string;
+    routeLabel: string;
+    /** Price display, with {amount} replaced by the number, e.g. "SAR {amount}". */
+    priceFormat: string;
+    previousPriceLabel: string;
+    vehicleRatesTitle: string;
+    bookLabel: string;
+    /** Route id (from rates.json) to its label in this language. */
+    routes: Record<string, string>;
+  };
   articlesSection: {
     id: string;
     eyebrow: string;
@@ -209,6 +223,8 @@ export type SiteContent = {
 export type Vehicle = {
   id: string;
   name: string;
+  /** Short name for narrow places such as the rates table column headers. */
+  shortName: string;
   category: string;
   description: string;
   passengers: number;
@@ -224,6 +240,20 @@ export type Vehicle = {
   featured: boolean;
   price: string | null;
   suitability: string;
+};
+
+/** Prices for one vehicle, keyed by route id. Shared by every language. */
+export type VehicleRates = {
+  vehicleId: string;
+  prices: Record<string, number>;
+  /** Optional earlier price per route, shown struck through. */
+  previousPrices: Record<string, number>;
+};
+
+export type RatesData = {
+  routes: string[];
+  featuredRoute: string;
+  vehicles: VehicleRates[];
 };
 
 export type Service = {

@@ -20,6 +20,7 @@
   "copyrightYear": "2026",
   "navigation": [
     { "label": "Fleet", "href": "/fleet" },
+    { "label": "Rates", "href": "/#rates" },
     { "label": "Articles", "href": "/articles" },
     { "label": "FAQ", "href": "/#faq" }
   ],
@@ -98,6 +99,26 @@
     "nextLabel": "Next",
     "pageLabel": "Page {page} of {pages}",
     "paginationLabel": "Fleet pages"
+  },
+  "rates": {
+    "id": "rates",
+    "eyebrow": "Rates",
+    "title": "Fixed prices\nper journey",
+    "intro": "Prices per vehicle in Saudi Riyals. Message us on WhatsApp to book or to ask about a route that is not listed.",
+    "routeLabel": "Route",
+    "priceFormat": "SAR {amount}",
+    "previousPriceLabel": "Was",
+    "vehicleRatesTitle": "Rates",
+    "bookLabel": "Book on WhatsApp",
+    "routes": {
+      "jeddah-makkah": "Jeddah to Makkah",
+      "makkah-jeddah": "Makkah to Jeddah",
+      "makkah-ziyarat": "Makkah Ziyarat",
+      "makkah-madinah": "Makkah to Madinah",
+      "madinah-makkah": "Madinah to Makkah",
+      "madinah-ziyarat": "Madinah Ziyarat",
+      "madinah-airport": "Madinah Airport"
+    }
   },
   "articlesSection": {
     "id": "articles",
@@ -227,7 +248,7 @@
     "route": "Hello, I would like to enquire about a transfer from {origin} to {destination}. Please share availability and pricing. My travel date is: "
   },
   "seo": {
-    "title": "Al Rihla VIP Transport — Private transfers",
+    "title": "Al Rihla VIP Transport - Umrah Taxi Makkah Madinah Jeddah",
     "description": "Private transfers and comfortable journeys between airports, hotels, cities, and the places you need to be. Inquire on WhatsApp.",
     "ogImage": "/images/hero.jpg",
     "ogImageAlt": "Placeholder photograph of a black luxury sedan at dusk."
