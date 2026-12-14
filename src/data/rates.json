@@ -21,7 +21,7 @@
         "madinah-ziyarat": 150,
         "madinah-airport": 120
       },
-      "previousPrices": { "jeddah-makkah": 210 }
+      "previousPrices": {}
     },
     {
       "vehicleId": "hyundai-staria",
@@ -34,7 +34,7 @@
         "madinah-ziyarat": 250,
         "madinah-airport": 200
       },
-      "previousPrices": { "jeddah-makkah": 260 }
+      "previousPrices": {}
     },
     {
       "vehicleId": "toyota-hiace-passenger-bus",
@@ -47,7 +47,7 @@
         "madinah-ziyarat": 250,
         "madinah-airport": 250
       },
-      "previousPrices": { "jeddah-makkah": 350 }
+      "previousPrices": {}
     }
   ]
 }
