@@ -13,11 +13,11 @@
     {
       "vehicleId": "toyota-camry",
       "prices": {
-        "jeddah-makkah": 200,
-        "makkah-jeddah": 200,
+        "jeddah-makkah": 180,
+        "makkah-jeddah": 180,
         "makkah-ziyarat": 150,
-        "makkah-madinah": 350,
-        "madinah-makkah": 350,
+        "makkah-madinah": 300,
+        "madinah-makkah": 300,
         "madinah-ziyarat": 150,
         "madinah-airport": 120
       },
@@ -26,11 +26,11 @@
     {
       "vehicleId": "hyundai-staria",
       "prices": {
-        "jeddah-makkah": 250,
-        "makkah-jeddah": 250,
+        "jeddah-makkah": 200,
+        "makkah-jeddah": 200,
         "makkah-ziyarat": 250,
-        "makkah-madinah": 450,
-        "madinah-makkah": 450,
+        "makkah-madinah": 400,
+        "madinah-makkah": 400,
         "madinah-ziyarat": 250,
         "madinah-airport": 200
       },
@@ -42,8 +42,8 @@
         "jeddah-makkah": 300,
         "makkah-jeddah": 300,
         "makkah-ziyarat": 250,
-        "makkah-madinah": 550,
-        "madinah-makkah": 550,
+        "makkah-madinah": 500,
+        "madinah-makkah": 500,
         "madinah-ziyarat": 250,
         "madinah-airport": 250
       },
